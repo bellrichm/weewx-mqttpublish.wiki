@@ -1,1 +1,1 @@
-Welcome to the weewx-mqttpublish wiki!
+This repository has a new home at, https://github.com/weewx-mqtt/publish
